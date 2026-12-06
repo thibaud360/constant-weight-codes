@@ -1,0 +1,45 @@
+ 1 A(30,10,15) L=1458 U=8948 gap=6.14 nb_est=2916.0 (29,10,15:1458) unmarked, n>28 simple construction  s=3.287
+ 2 A(31,10,11) L=651 U=4141 gap=6.36 nb_est=1051.2 (30,10,10:373) generic construction (s)  s=2.963
+ 3 A(31,10,15) L=1922 U=15031 gap=7.82 nb_est=3031.8 (30,10,14:1467) unmarked, n>28 simple construction  s=2.696
+ 4 A(31,12,9) L=50 U=94 gap=1.88 nb_est=94 (30,12,8:30) group/cyclic construction (c)  s=2.409
+ 5 A(30,12,11) L=120 U=268 gap=2.23 nb_est=190.9 (29,12,10:70) generic construction (s)  s=2.395
+ 6 A(32,12,9) L=60 U=110 gap=1.83 nb_est=110 (31,12,8:31) group/cyclic construction (c)  s=2.321
+ 7 A(30,10,9) L=203 U=657 gap=3.24 nb_est=326.7 (29,10,8:98) unmarked, n>28 simple construction  s=2.314
+ 8 A(32,10,14) L=2325 U=22213 gap=9.55 nb_est=3188.6 (31,10,13:1395) group/cyclic construction (g)  s=2.276
+ 9 A(32,14,15) L=96 U=277 gap=2.89 nb_est=160.0 (31,14,14:75) group/cyclic construction (g)  s=2.262
+10 A(29,10,9) L=168 U=523 gap=3.11 nb_est=273.9 (28,10,8:85) group/cyclic construction (g)  s=2.234
+11 A(31,12,11) L=186 U=380 gap=2.04 nb_est=284.6 (30,12,10:101) generic construction (s)  s=2.234
+12 A(31,14,15) L=72 U=183 gap=2.54 nb_est=120.1 (30,14,15:62) group/cyclic construction (c)  s=2.202
+13 A(29,10,10) L=266 U=1090 gap=4.1 nb_est=406.0 (28,10,9:140) group/cyclic construction (g)  s=2.174
+14 A(32,14,12) L=55 U=118 gap=2.15 nb_est=93.3 (31,14,11:35) group/cyclic construction (c)  s=2.168
+15 A(29,10,11) L=406 U=2036 gap=5.01 nb_est=593.2 (28,10,10:225) group/cyclic construction (g)  s=2.144
+16 A(30,14,12) L=36 U=62 gap=1.72 nb_est=62 (29,14,11:28) group/cyclic construction (c)  s=2.103
+17 A(31,14,12) L=45 U=77 gap=1.71 nb_est=77 (30,14,11:30) group/cyclic construction (c)  s=2.08
+18 A(28,10,12) L=390 U=1977 gap=5.07 nb_est=614.2 (27,10,12:351) group/cyclic construction (g)  s=2.074
+19 A(32,14,13) L=70 U=183 gap=2.61 nb_est=110.8 (31,14,12:45) group/cyclic construction (c)  s=2.057
+20 A(27,8,7) L=303 U=499 gap=1.65 nb_est=499 (26,8,6:130) generic construction (sd)  s=2.046
+21 A(32,10,15) L=2635 U=26361 gap=10.0 nb_est=3790.9 (31,10,14:1777) group/cyclic construction (g)  s=2.043
+22 A(31,10,13) L=1395 U=10530 gap=7.55 nb_est=1836.2 (30,10,12:770) group/cyclic construction (g)  s=2.035
+23 A(30,14,14) L=58 U=95 gap=1.64 nb_est=95 (29,14,14:58) unmarked, n>28 simple construction  s=2.027
+24 A(30,14,15) L=62 U=104 gap=1.68 nb_est=104 (29,14,15:58) group/cyclic construction (c)  s=2.01
+25 A(32,10,11) L=992 U=5696 gap=5.74 nb_est=1352.7 (31,10,10:465) group/cyclic construction (g)  s=2.004
+26 A(30,10,7) L=48 U=85 gap=1.77 nb_est=85 (29,10,6:20) generic construction (s); SHP/MS heuristic-searched family  s=2.0
+27 A(26,10,10) L=130 U=397 gap=3.05 nb_est=195.0 (25,10,9:75) group/cyclic construction (c)  s=1.975
+28 A(28,10,9) L=140 U=376 gap=2.69 nb_est=236.4 (27,10,8:76) group/cyclic construction (g)  s=1.966
+29 A(32,10,13) L=1984 U=16755 gap=8.45 nb_est=2498.5 (31,10,12:1015) group/cyclic construction (g)  s=1.958
+30 A(24,10,9) L=56 U=116 gap=2.07 nb_est=88.0 (23,10,8:33) group/cyclic construction (c)  s=1.92
+31 A(32,10,7) L=64 U=124 gap=1.94 nb_est=124 (31,10,6:31) group/cyclic construction (c); SHP/MS heuristic-searched family  s=1.915
+32 A(32,10,12) L=1395 U=10446 gap=7.49 nb_est=1736.0 (31,10,11:651) group/cyclic construction (g)  s=1.863
+33 A(32,14,11) L=40 U=68 gap=1.7 nb_est=68 (31,14,10:31) unmarked, n>28 simple construction  s=1.857
+34 A(31,10,10) L=465 U=2036 gap=4.38 nb_est=629.3 (30,10,9:203) group/cyclic construction (g)  s=1.846
+35 A(26,10,11) L=168 U=565 gap=3.36 nb_est=236.4 (25,10,10:100) group/cyclic construction (c)  s=1.831
+36 A(32,10,8) L=145 U=402 gap=2.77 nb_est=248.0 (31,10,7:62) unmarked, n>28 simple construction; SHP/MS heuristic-searched family  s=1.82
+37 A(29,10,12) L=543 U=3091 gap=5.69 nb_est=744.3 (28,10,11:308) unmarked, n>28 simple construction  s=1.816
+38 A(25,10,11) L=125 U=379 gap=3.03 nb_est=172.7 (24,10,10:76) group/cyclic construction (c)  s=1.725
+39 A(32,14,14) L=96 U=233 gap=2.43 nb_est=137.1 (31,14,13:60) group/cyclic construction (g)  s=1.713
+40 A(32,10,16) L=3038 U=27429 gap=9.03 nb_est=3844.0 (31,10,16:1922) unmarked, n>28 simple construction  s=1.706
+41 A(25,10,10) L=100 U=262 gap=2.62 nb_est=140.0 (24,10,9:56) group/cyclic construction (c)  s=1.691
+42 A(27,12,11) L=54 U=90 gap=1.67 nb_est=81.0 (26,12,10:33) group/cyclic construction (c)  s=1.672
+43 A(26,8,13) L=3588 U=7080 gap=1.97 nb_est=5220.0 (25,8,13:2610) generic construction (sb)  s=1.665
+44 A(31,14,13) L=60 U=129 gap=2.15 nb_est=85.8 (30,14,12:36) group/cyclic construction (c)  s=1.657
+45 A(28,12,13) L=112 U=244 gap=2.18 nb_est=176.6 (27,12,12:82) group/cyclic construction (g)  s=1.656

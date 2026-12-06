@@ -1,0 +1,21 @@
+# build outputs
+cw32/bch
+cw32/ils
+cw32/pool
+cw32/sils
+cw32/tabu
+*.o
+__pycache__/
+# large / regenerable search data
+cw32/pools/
+cw32/runs/
+cw32/cosets/
+cwtable/sym/
+cwtable/work/
+cwtable/cache/
+cwtable/gs/
+# third-party material (Brouwer's pages; codes reconstructed from a shared hint)
+cwtable/raw/
+cw32/hint642.py
+cw32/hint_642.*
+.DS_Store
