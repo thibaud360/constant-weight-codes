@@ -19,3 +19,12 @@ cwtable/raw/
 cw32/hint642.py
 cw32/hint_642.*
 .DS_Store
+# covering arrays: third-party data, downloaded arrays, run outputs, binaries
+ca/raw/
+ca/arrays/
+ca/runs/
+ca/records/superseded/
+ca/ca_check
+ca/ca_sa
+# email drafts stay local
+drafts/

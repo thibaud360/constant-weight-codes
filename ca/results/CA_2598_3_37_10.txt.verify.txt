@@ -1,0 +1,5 @@
+ca_check: OK: CA(2598;3,37,10): all 7770 column 3-sets cover all 1000 tuples
+ca_verify.py: VERIFIED: CA(N=2598; t=3, k=37, v=10)
+sha256: 5089d86684ea00ed21436cdbb70adf7c93f8e94a84a3c6a05463908e83fd0e4c
+table best (ca_table.csv, k'>=37): 2607
+method: SA row reduction (ca_sa.c) from records/CA_2599_3_37_10.txt, seed 3639

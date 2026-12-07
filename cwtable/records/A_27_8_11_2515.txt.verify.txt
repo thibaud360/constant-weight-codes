@@ -1,0 +1,2 @@
+OK: 2515 words, n=27, w=11, min distance 8 (>= 8)
+method: ILS from table code

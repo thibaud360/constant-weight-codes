@@ -269,8 +269,24 @@ qlock = threading.Lock()
 state = {"i": 0}
 
 
+def priority_job():
+    if not os.path.exists("priority.csv"):
+        return None
+    for c in csv.DictReader(open("priority.csv")):
+        cl = f"claims/{c['n']}_{c['d']}_{c['w']}_p1"
+        try:
+            os.mkdir(cl)
+            return (dict(c), BUDGET, 1)
+        except FileExistsError:
+            continue
+    return None
+
+
 def next_job():
     with qlock:
+        j = priority_job()
+        if j:
+            return j
         while True:
             if state["i"] < len(queue):
                 c = queue[state["i"]]; state["i"] += 1; job = (c, BUDGET, 1)

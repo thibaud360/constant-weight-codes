@@ -1,0 +1,2 @@
+OK: 2168 words, n=28, w=10, min distance 8 (>= 8)
+method: re-centred ILS (table code)

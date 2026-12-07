@@ -1,0 +1,2 @@
+OK: 3399 words, n=27, w=12, min distance 8 (>= 8)
+method: re-centred ILS (re-centred ILS (ILS from lengthened A(26,8,12)))

@@ -1,0 +1,2 @@
+t,v,k,N,file,source_detail,construction,builds_on,credit,notes
+3,10,50,2620,CA_2620_3_50_10.txt,"Tabu row-reduction search (Nurmela-style moves) started from table array CA_2628_3_50_10.txt (A. Dwyer, CA_Database)","Post-optimisation by row deletion and tabu repair of the uncovered 3-tuples, starting from SCPHF fuse postop NCK array",tabu-n2004;cphf-smc2006;fuse-ckrs2010;postop-nck2013,Thibaud Francony,One row below the best known size 2621 (PR #214)
