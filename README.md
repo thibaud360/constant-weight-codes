@@ -9,15 +9,16 @@ checked by two independent exact checkers before it is listed.
 ## 1. Binary constant-weight codes (Brouwer's table)
 
 A(n,d,w) is the largest number of binary words of length n and weight w with pairwise Hamming distance ≥ d.
-Reference: Andries Brouwer's table, https://aeb.win.tue.nl/codes/Andw.html (values below as of 2026-12-07).
+Reference: Andries Brouwer's table, https://aeb.win.tue.nl/codes/Andw.html (checked 2026-12-08).
 
-| Bound | Table lower bound | New | File |
-|---|---|---|---|
-| A(31,10,14) | 1777 | **≥ 1778** | `cwtable/records/A_31_10_14_1778.txt` |
-| A(27,8,11) | 2503 | **≥ 2515** | `cwtable/records/A_27_8_11_2515.txt` |
-| A(27,8,12) | 3393 | **≥ 3399** | `cwtable/records/A_27_8_12_3399.txt` |
-| A(28,8,10) | 2167 | **≥ 2168** | `cwtable/records/A_28_8_10_2168.txt` |
-| A(28,8,11) | 3832 | **≥ 3842** | `cwtable/records/A_28_8_11_3842.txt` |
+| Bound | Previous table value | New | Status (2026-12-08) | File |
+|---|---|---|---|---|
+| A(27,8,11) | 2503 | **≥ 2515** | in the table (Fra) | `cwtable/records/A_27_8_11_2515.txt` |
+| A(27,8,12) | 3393 | **≥ 3399** | in the table (Fra) | `cwtable/records/A_27_8_12_3399.txt` |
+| A(28,8,10) | 2167 | **≥ 2168** | in the table (Fra) | `cwtable/records/A_28_8_10_2168.txt` |
+| A(28,8,11) | 3832 | **≥ 3842** | in the table (Fra) | `cwtable/records/A_28_8_11_3842.txt` |
+| A(28,8,9) | 1419 | **≥ 1428** | submitted 2026-12-08 | `cwtable/records/A_28_8_9_1428.txt` |
+| A(31,10,14) | 1777 | ≥ 1778 | since improved to 1781 by D. Stapleton | `cwtable/records/A_31_10_14_1778.txt` |
 
 Each file has one codeword per line (n characters 0/1). Check one yourself (Python 3, no dependencies):
 
